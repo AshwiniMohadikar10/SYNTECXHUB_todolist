@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+
+body{
+    font-family: sans-serif;
+    background: url("wallpaper.jpg") no-repeat center center/cover;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.todo-list{
+    width:100%;
+    max-width:420px;
+    padding:2rem;
+    border-radius:10px;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.08);
+    border:none;
+    box-shadow:0 0 25px rgba(0,0,0,0.5);
+    color:#fff;
+}
+
+.todo-list h1{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+.input{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.input input{
+    flex:1;
+    padding:9px 10px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    font-size:1rem;
+    font-weight: 400;
+    background:#fff;
+    color:#333;
+    box-shadow:1px 2px 5px rgba(6, 6, 6, 0.2);
+}
+
+
+.input button{
+    width:37px;
+    height:37px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    color:#333;
+    font-size:1rem;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:0.3s;
+    box-shadow:1px 2px 5px rgba(0,0,0,0.2);
+}
+
+.input button:hover{
+    background:#f9819d;
+    color:#fff;
+    transform:scale(1.0);
+}
+
+.list{
+    width:100%;
+    margin-top:25px;
+}
+
+.list ul{
+ 
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 12px;
+    border-radius:10px;
+    margin-bottom:15px;
+    background:rgba(255,255,255,0.12);
+    color:white;
+    font-weight: 400;
+    box-shadow:0 2px 5px rgba(0,0,0,0.3);
+    gap:10px;
+    font-size:1rem;
+}
+
+.list ul .icons i{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.list ul span{
+    flex:1;
+}
+
+.list ul  i:hover{
+    color:black;
+    transform:scale(1.2);
+}
+
+.check{
+    width:18px;
+    height:18px;
+    cursor:pointer;
+    accent-color:skyblue;
+    box-shadow: 0 3px 5px rgb(71, 70, 70);
+}
+.completed{
+    text-decoration: line-through;
+}
+
+
